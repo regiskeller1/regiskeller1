@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="Agente que documenta uma alteração de bot">
+    <defs>
+        <style>
+            .l { opacity: 0; animation: entra .3s ease-out forwards; }
+            .cursor { animation: pisca 1s steps(1) infinite; }
+            @keyframes entra { to { opacity: 1; } }
+            @keyframes pisca { 50% { opacity: 0; } }
+        </style>
+    </defs>
+    <rect width="760" height="300" rx="16" fill="#0a0d12" stroke="#1e2633"/>
+    <rect width="760" height="38" rx="16" fill="#11161f"/>
+    <rect y="22" width="760" height="16" fill="#11161f"/>
+    <circle cx="24" cy="19" r="6" fill="#ffb000"/>
+    <circle cx="44" cy="19" r="6" fill="#2f3a4b"/>
+    <circle cx="64" cy="19" r="6" fill="#2f3a4b"/>
+    <text x="380" y="24" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#7a8697">agente-doc · bot de exemplo (Fibra Ipê)</text>
+
+    <g font-family="Consolas, 'Courier New', monospace" font-size="15">
+        <text class="l" style="animation-delay:.2s" x="24" y="72" fill="#e9eef5"><tspan fill="#ffb000">$</tspan> agente-doc --alteracao "Pix na fatura"</text>
+        <text class="l" style="animation-delay:.9s" x="24" y="100" fill="#8b7bff">lendo 6 mudanças no builder…</text>
+        <text class="l" style="animation-delay:1.6s" x="24" y="128" fill="#8c98a8"><tspan fill="#34d399">✓</tspan> resumo: fatura agora oferece Pix copia e cola</text>
+        <text class="l" style="animation-delay:2.1s" x="24" y="156" fill="#8c98a8"><tspan fill="#34d399">✓</tspan> blocos: <tspan fill="#34d399">2 novos</tspan> · <tspan fill="#ffb000">1 alterado</tspan></text>
+        <text class="l" style="animation-delay:2.6s" x="24" y="184" fill="#8c98a8"><tspan fill="#34d399">✓</tspan> script novo: gerarPixJs (entrada e saída de exemplo)</text>
+        <text class="l" style="animation-delay:3.1s" x="24" y="212" fill="#8c98a8"><tspan fill="#34d399">✓</tspan> POST /v1/faturas/{id}/pix → <tspan fill="#34d399">201</tspan> · <tspan fill="#ffb000">404</tspan> · <tspan fill="#ffb000">409</tspan></text>
+        <text class="l" style="animation-delay:3.6s" x="24" y="240" fill="#8c98a8"><tspan fill="#34d399">✓</tspan> como desfazer</text>
+        <text class="l" style="animation-delay:4.2s" x="24" y="272" fill="#34d399">doc pronta, é só revisar <tspan class="cursor" fill="#ffb000">▌</tspan></text>
+    </g>
+</svg>
